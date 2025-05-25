@@ -31,42 +31,11 @@ voto-ristorante_tuschi | Sistema di votazione per ristoranti con media punteggi.
 <li>
 <p>Apri il file .cpp nella cartella del progetto desiderato.</p>
 </li>
-<li>
-<pre><code class="language-bash">g++ nomefile.cpp -o nomefile
-./nomefile
-</code></pre>
-</li>
 </ol>
 <blockquote>
 <p><strong>Nota</strong>: i nomi dei file <code inline="">.cpp</code> variano per ogni cartella, controlla prima di compilare.</p>
 </blockquote>
 <hr>
-<h3>🔧 Deployment</h3>
-<p>Questo repository è pubblicato tramite <strong>GitHub Pages</strong>. Visita il sito collegato per visualizzare eventuali progetti HTML.</p>
-<hr>
-<h3>📊 Linguaggi utilizzati</h3>
-<ul>
-<li>
-<p><strong>C++</strong>: 81.2%</p>
-</li>
-<li>
-<p><strong>HTML</strong>: 18.8%</p>
-</li>
-</ul>
-<hr>
-<h3>📥 Suggerimenti futuri</h3>
-<ul>
-<li>
-<p>Aggiungere screenshot dei programmi in esecuzione.</p>
-</li>
-<li>
-<p>Inserire una breve spiegazione nel <code inline="">README.md</code> per ogni progetto.</p>
-</li>
-<li>
-<p>Collegare ogni cartella a una pagina wiki dedicata con esempi e codice.</p>
-</li>
-</ul>
-<hr>
-<p>Se vuoi che converta questa wiki in formato <code inline="">markdown</code> per essere incollata direttamente in GitHub, fammelo sapere!</p></body></html><!--EndFragment-->
+</html><!--EndFragment-->
 </body>
 </html>
