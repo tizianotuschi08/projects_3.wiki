@@ -26,13 +26,12 @@ voto-ristorante_tuschi | Sistema di votazione per ristoranti con media punteggi.
 <h3>🧑‍💻 Come eseguire i progetti</h3>
 <ol>
 <li>
-<p>Assicurati di avere installato un compilatore C++ (es. <code inline="">g++</code> o <code inline="">clang</code>).</p>
+<p>Assicurati di avere installato un compilatore C++ (es. <code inline="">Red Panda Dev c++</code> o <code inline="">VS Code</code>).</p>
 </li>
 <li>
-<p>Apri il terminale nella cartella del progetto desiderato.</p>
+<p>Apri il file .cpp nella cartella del progetto desiderato.</p>
 </li>
 <li>
-<p>Compila il file principale:</p>
 <pre><code class="language-bash">g++ nomefile.cpp -o nomefile
 ./nomefile
 </code></pre>
