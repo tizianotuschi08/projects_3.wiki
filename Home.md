@@ -1,7 +1,4 @@
-Welcome to the projects wiki!<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Ecco un esempio di <strong>Wiki</strong> che puoi inserire su GitHub per documentare il tuo repository, basato sulla struttura e i file visibili nell'immagine:</p>
-<hr>
+<html>
 <h2>📚 Wiki - Progetti C++</h2>
 <p>Benvenuto nella wiki del repository <strong>projects</strong>! Qui troverai una descrizione dettagliata di ogni progetto incluso in questo repository, insieme a istruzioni su come eseguire i programmi e informazioni aggiuntive utili.</p>
 <hr>
