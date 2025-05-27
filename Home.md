@@ -18,6 +18,7 @@ temperatura_tuschi | Conversione e analisi di temperature tra diverse unità.
 tiro-dadi_tuschi | Simulazione di lanci di dadi per gioco o statistica.
 voto-ristorante_tuschi | Sistema di votazione per ristoranti con media punteggi.
 mcm-mcd_tuschi | Algoritmo per calcolo di MCM e MCD di due numeri.
+voto-ristorante_tuschi | Gestione di recensioni a voto per i ristoranti.
 
 
 
